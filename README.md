@@ -1,3 +1,5 @@
+
+
 # betfair-node
 
 A comprehensive Node.js TypeScript library for the Betfair Exchange API, providing both JSON-RPC API integration and real-time Exchange Stream API support for automated betting and trading applications. Features advanced market recording capabilities for capturing raw TLS stream data and structured market summaries.
@@ -42,6 +44,8 @@ A comprehensive Node.js TypeScript library for the Betfair Exchange API, providi
 - **Production-Ready Monitoring**: Robust heartbeat and error handling for long recordings
 
 ## Installation
+
+Requires Node.js 16 or later.
 
 ```bash
 npm install betfair-node
